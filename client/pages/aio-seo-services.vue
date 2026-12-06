@@ -46,13 +46,21 @@
           </p>
         </div>
 
-        <div class="mt-8">
+        <div class="mt-7 space-y-3">
           <a
             href="#aio-contact"
             class="inline-flex items-center justify-center px-7 py-3 rounded-md bg-[#86d61d] hover:bg-[#74bf14] text-[#1a2b42] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book Free Strategy Call
           </a>
+          <p class="text-xs text-[#5c6b7f]">
+            Related reading:
+            <NuxtLink to="/blend-geo-aio-aeo-google-rankings-2025" class="text-[#86d61d] font-semibold hover:underline">
+              How GEO, AIO &amp; AEO Work Together
+            </NuxtLink>
+            ·
+            <NuxtLink to="/blog" class="text-[#86d61d] font-semibold hover:underline">View All SEO Guides</NuxtLink>
+          </p>
         </div>
       </div>
     </section>
@@ -228,6 +236,8 @@
         </div>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

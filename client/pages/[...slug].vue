@@ -1,9 +1,11 @@
 <template>
-  <WpClonedPage :slug="normalizedSlug" />
+  <BlogPostView v-if="isBlogPost" :slug="normalizedSlug" />
+  <WpClonedPage v-else :slug="normalizedSlug" />
 </template>
 
 <script setup lang="ts">
 import { computed } from 'vue'
+import blogIndexData from '~/data/blogIndex.json'
 
 const route = useRoute()
 
@@ -19,5 +21,14 @@ if (normalizedSlug.value === 'about-me') {
   await navigateTo('/aio-seo-services', { replace: true })
 } else if (normalizedSlug.value === 'local-seo-for-coaches-usa-2026') {
   await navigateTo('/local-seo-for-coaches', { replace: true })
+} else if (/^blog\/page\/(\d+)$/.test(normalizedSlug.value)) {
+  const pageNum = normalizedSlug.value.match(/^blog\/page\/(\d+)$/)?.[1]
+  await navigateTo(`/blog?page=${pageNum}`, { replace: true })
+} else if (/^category\/([^/]+)(?:\/page\/\d+)?$/.test(normalizedSlug.value)) {
+  const catSlug = normalizedSlug.value.match(/^category\/([^/]+)/)?.[1]
+  await navigateTo(`/blog?category=${catSlug}`, { replace: true })
 }
+
+const blogSlugs = new Set((blogIndexData as Array<{ slug: string }>).map((p) => p.slug))
+const isBlogPost = computed(() => blogSlugs.has(normalizedSlug.value))
 </script>

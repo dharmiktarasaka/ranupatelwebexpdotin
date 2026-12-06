@@ -82,6 +82,12 @@
           <span>
             <strong class="text-[#1a2b42]">Fact:</strong> 53% of mobile users leave a site if it takes longer than 3
             seconds to load (Google).
+            <NuxtLink
+              to="/freelance-web-design-california-vs-agencies"
+              class="text-[#86d61d] font-semibold hover:underline ml-1"
+            >
+              Read: Freelance Web Design California vs Agencies →
+            </NuxtLink>
           </span>
         </p>
       </div>
@@ -250,6 +256,8 @@
         </div>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

@@ -3,6 +3,13 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   modules: ['@nuxtjs/tailwindcss'],
   css: ['~/assets/css/main.css'],
+  vite: {
+    server: {
+      watch: {
+        ignored: ['**/public/wp-content/**', '**/public/_wp/**', '**/public/_blog/**']
+      }
+    }
+  },
   app: {
     head: {
       title: 'RP Web Expert | Local SEO, Website Strategy & Google Business Profile Expert',

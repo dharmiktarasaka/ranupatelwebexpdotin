@@ -17,20 +17,22 @@
           class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow"
         >
           <!-- Natural 396:262 aspect ratio with shrink-0 so flexbox never squishes or crops the thumbnail -->
-          <div class="relative shrink-0 w-full overflow-hidden bg-slate-100" style="aspect-ratio: 396 / 262;">
+          <NuxtLink :to="`/${post.slug}`" class="relative shrink-0 w-full overflow-hidden bg-slate-100 block" style="aspect-ratio: 396 / 262;">
             <img :src="post.image" :alt="post.title" class="w-full h-full object-cover block" />
             <span
               class="absolute top-3 right-3 px-3 py-1 rounded-full bg-[#86d61d] text-white text-[10px] font-bold tracking-wide uppercase shadow-sm"
             >
               {{ post.category }}
             </span>
-          </div>
+          </NuxtLink>
 
           <!-- Card Content -->
           <div class="p-6 flex-1 flex flex-col justify-between">
             <div>
               <h3 class="text-base font-bold text-[#1a2b42] leading-snug mb-3">
-                {{ post.title }}
+                <NuxtLink :to="`/${post.slug}`" class="hover:text-[#86d61d] transition-colors">
+                  {{ post.title }}
+                </NuxtLink>
               </h3>
               <p class="text-xs text-[#5c6b7f] leading-relaxed mb-5">
                 {{ post.excerpt }}
@@ -38,7 +40,7 @@
             </div>
 
             <div>
-              <NuxtLink to="/#insights" class="text-[11px] font-bold text-[#86d61d] hover:underline uppercase">
+              <NuxtLink :to="`/${post.slug}`" class="text-[11px] font-bold text-[#86d61d] hover:underline uppercase">
                 READ MORE »
               </NuxtLink>
             </div>
@@ -55,7 +57,7 @@
 
       <div class="flex justify-center mt-10">
         <NuxtLink
-          to="/#insights"
+          to="/blog"
           class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
         >
           <span>View All Articles</span>

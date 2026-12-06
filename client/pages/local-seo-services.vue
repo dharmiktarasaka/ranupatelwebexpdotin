@@ -72,6 +72,13 @@
 
             <p class="text-xs sm:text-sm text-[#5c6b7f] leading-relaxed pt-2">
               Let’s fix these gaps with a smart, honest approach that works for real people — and search engines.
+              <NuxtLink to="/local-seo-audit-2025" class="text-[#86d61d] font-semibold hover:underline ml-1">
+                See our Local SEO Audit Guide
+              </NuxtLink>
+              or
+              <NuxtLink to="/blog" class="text-[#86d61d] font-semibold hover:underline">
+                browse all Local SEO articles →
+              </NuxtLink>
             </p>
           </div>
         </div>
@@ -291,6 +298,8 @@
         </p>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

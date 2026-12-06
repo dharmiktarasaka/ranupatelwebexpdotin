@@ -129,6 +129,12 @@
             At <strong class="text-[#1a2b42]">Roofing Marketing Experts</strong>, I specialize in solving these problems
             by crafting digital strategies that deliver measurable results. Let me handle the marketing while you focus
             on what you do best—delivering excellent roofing services.
+            <NuxtLink
+              to="/roofing-digital-marketing-strategies"
+              class="text-[#86d61d] font-semibold hover:underline ml-1"
+            >
+              Read: 10 Proven Roofing Marketing Strategies →
+            </NuxtLink>
           </p>
         </div>
 
@@ -424,7 +430,10 @@
       </div>
     </section>
 
-    <!-- 9. FREQUENTLY ASKED QUESTIONS (FAQS) -->
+    <!-- 9. RESEARCH, GUIDES & PRACTICAL INSIGHTS -->
+    <BlogInsightsSection />
+
+    <!-- 10. FREQUENTLY ASKED QUESTIONS (FAQS) -->
     <section class="py-20 bg-[#f8fafc]">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10">

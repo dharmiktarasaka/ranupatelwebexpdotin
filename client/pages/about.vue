@@ -130,6 +130,9 @@
               Today, I don’t just “build websites.” I provide
               <strong class="text-[#475569]">end-to-end Local SEO strategy</strong> with one goal:
               <strong class="text-[#475569]">measurable business results.</strong>
+              <NuxtLink to="/blog" class="text-[#86d61d] font-semibold hover:underline ml-1">
+                Read my latest SEO &amp; web strategy guides →
+              </NuxtLink>
             </p>
           </div>
 
@@ -353,7 +356,10 @@
       </div>
     </section>
 
-    <!-- 12. READY TO GET STARTED? FORM -->
+    <!-- 12. RESEARCH, GUIDES & PRACTICAL INSIGHTS -->
+    <BlogInsightsSection />
+
+    <!-- 13. READY TO GET STARTED? FORM -->
     <section id="about-contact" class="py-20 bg-[#f8fafc] pt-4">
       <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10">

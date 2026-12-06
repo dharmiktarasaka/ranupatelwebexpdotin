@@ -71,7 +71,12 @@
 
             <p class="text-xs sm:text-sm text-[#475569] font-medium pt-2 flex items-start gap-2">
               <ArrowRight class="w-4 h-4 text-[#86d61d] shrink-0 mt-0.5" />
-              <span>An SEO audit is your visibility scorecard — showing you exactly what to fix first.</span>
+              <span>
+                An SEO audit is your visibility scorecard — showing you exactly what to fix first.
+                <NuxtLink to="/local-seo-audit-2025" class="text-[#86d61d] font-semibold hover:underline ml-1">
+                  Explore our Local SEO Audit Checklist →
+                </NuxtLink>
+              </span>
             </p>
           </div>
         </div>
@@ -270,6 +275,8 @@
         </p>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

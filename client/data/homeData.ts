@@ -53,6 +53,7 @@ export const strategicServices = [
       'Higher enquiry potential'
     ],
     cta: 'Get My SEO Roadmap',
+    to: '/seo-audit-services',
     icon: 'search'
   },
   {
@@ -66,6 +67,7 @@ export const strategicServices = [
       'Improved local trust'
     ],
     cta: 'Explore Local SEO',
+    to: '/local-seo-services',
     icon: 'compass'
   },
   {
@@ -79,6 +81,7 @@ export const strategicServices = [
       'Increased customer confidence'
     ],
     cta: 'Optimize Your Google Listing',
+    to: '/google-business-profile',
     icon: 'building'
   },
   {
@@ -92,31 +95,18 @@ export const strategicServices = [
       'Stronger online credibility'
     ],
     cta: 'Redesign My Site to Convert',
+    to: '/contact-me',
     icon: 'globe'
   }
 ]
 
 export const extraServices = [
-  {
-    title: 'AI Search Visibility & Entity SEO',
-    description:
-      'Structure your website content, schema markup, and brand entity signals so AI-powered search engines accurately understand and recommend your business.',
-    outcomes: [
-      'Stronger brand entity clarity',
-      'Better AI Overview readiness',
-      'Structured schema implementation'
-    ]
-  },
-  {
-    title: '90-Minute Strategy Audit',
-    description:
-      'A focused deep-dive review of your website, Google Business Profile, and local competitors with a prioritized action plan you can execute immediately.',
-    outcomes: [
-      'Clear 90-day roadmap',
-      'Quick-win fixes identified',
-      'Actionable recording & checklist'
-    ]
-  }
+  { title: 'Web Development', to: '/web-design-services' },
+  { title: 'Digital Marketing', to: '/local-seo-services' },
+  { title: 'Maintenance & Support', to: '/contact-me' },
+  { title: 'E-Commerce Solutions', to: '/contact-me' },
+  { title: 'AI Automation Services', to: '/contact-me' },
+  { title: 'IT Consulting & Hosting', to: '/contact-me' }
 ]
 
 export const growthFrameworkSteps = [
@@ -225,28 +215,31 @@ export const areasOfExpertise = [
 
 export const blogPosts = [
   {
+    slug: 'pretty-websites-killing-local-businesses-strategist-cure',
     title: 'Why “Pretty Websites” Are Quietly Killing Local Businesses (And The Strategist’s Cure)',
     excerpt: 'Why “Pretty Websites” Are Quietly Killing Local Businesses (And The',
     category: 'DIGITAL MARKETING',
     date: 'October 9, 2026',
     comments: 'No Comments',
-    image: '/images/blog-1.jpg'
+    image: '/wp-content/uploads/2026/10/From-Pretty-Websites-to-Real-Growth.webp'
   },
   {
+    slug: 'why-business-not-showing-google-maps-ahmedabad',
     title: 'Why Your Ahmedabad Business Isn’t Getting Found on Google Maps: 9 Things to Check',
     excerpt: 'Introduction Imagine a potential customer searching Google for a service',
     category: 'LOCAL SEO',
     date: 'September 30, 2026',
     comments: 'No Comments',
-    image: '/images/blog-2.jpg'
+    image: '/wp-content/uploads/2026/09/Local-SEO-Ahmedabad.jpg'
   },
   {
+    slug: 'local-seo-services-in-ahmedabad',
     title: 'Local SEO Services in Ahmedabad: How Small Businesses Can Get Found on Google',
     excerpt: 'Introduction Imagine someone in Ahmedabad needs the exact service your',
     category: 'LOCAL SEO',
     date: 'September 29, 2026',
     comments: 'No Comments',
-    image: '/images/blog-3.jpg'
+    image: '/wp-content/uploads/2026/09/local-SEO-services-in-Ahmedabad.jpg'
   }
 ]
 

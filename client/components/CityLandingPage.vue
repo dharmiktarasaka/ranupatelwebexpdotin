@@ -48,6 +48,12 @@
           {{ config.introOutro }}
         </p>
 
+        <p v-if="config.blogLink" class="mt-4 text-xs sm:text-sm">
+          <NuxtLink :to="config.blogLink.to" class="text-[#86d61d] font-semibold hover:underline">
+            {{ config.blogLink.label }} →
+          </NuxtLink>
+        </p>
+
         <div v-if="config.introCta" class="mt-8">
           <a
             href="#city-contact"
@@ -273,6 +279,8 @@
         </div>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

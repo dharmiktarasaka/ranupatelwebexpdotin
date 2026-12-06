@@ -63,6 +63,9 @@
 
         <p class="mt-6 text-xs sm:text-sm text-[#5c6b7f]">
           We fix all of this with a strategy that balances AI trust and human conversion.
+          <NuxtLink to="/how-to-get-coaching-clients-online" class="text-[#86d61d] font-semibold hover:underline ml-1">
+            Read: How to Get Coaching Clients Online →
+          </NuxtLink>
         </p>
 
         <div class="mt-6">
@@ -305,6 +308,8 @@
         </div>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

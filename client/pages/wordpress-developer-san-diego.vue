@@ -76,6 +76,12 @@
           As a strategist, I bridge the gap. You get the <strong class="text-[#1a2b42]">creativity of a freelancer</strong>,
           the <strong class="text-[#1a2b42]">systems of an agency</strong>, and the
           <strong class="text-[#1a2b42]">strategy of a consultant</strong>—without the overhead.
+          <NuxtLink
+            to="/why-san-diego-businesses-should-hire-freelance-wordpress-developers"
+            class="text-[#86d61d] font-semibold hover:underline ml-1"
+          >
+            Read our San Diego WordPress Guide →
+          </NuxtLink>
         </p>
       </div>
     </section>
@@ -239,6 +245,8 @@
         </div>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>

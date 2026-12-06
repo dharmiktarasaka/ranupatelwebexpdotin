@@ -18,12 +18,12 @@
     </div>
 
     <!-- eslint-disable-next-line vue/no-v-html -->
-    <div v-else class="wp-cloned-content" @click="handleContentClick" v-html="pageData.html" />
+    <div v-else ref="contentRef" class="wp-cloned-content" @click="handleContentClick" v-html="pageData.html" />
   </div>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, nextTick, onMounted, ref, watch } from 'vue'
 
 interface WpPageData {
   route: string
@@ -39,6 +39,26 @@ const props = defineProps<{
 }>()
 
 const cleanSlug = computed(() => props.slug.replace(/^\/+|\/+$/g, ''))
+const contentRef = ref<HTMLElement | null>(null)
+
+function hydrateLazyImages() {
+  if (!contentRef.value) return
+  const imgs = contentRef.value.querySelectorAll('img')
+  imgs.forEach((img) => {
+    const dataSrc = img.getAttribute('data-src') || img.getAttribute('data-lazy-src')
+    if (dataSrc && (!img.getAttribute('src') || img.getAttribute('src')?.startsWith('data:image/svg+xml'))) {
+      img.setAttribute('src', dataSrc)
+    }
+    const dataSrcset = img.getAttribute('data-srcset')
+    if (dataSrcset) {
+      img.setAttribute('srcset', dataSrcset)
+    }
+    img.classList.remove('lazyload', 'lazyloading')
+  })
+}
+
+onMounted(() => hydrateLazyImages())
+
 
 const requestFetch = useRequestFetch()
 
@@ -71,6 +91,11 @@ useHead(() => {
       ? [{ children: pageData.value.inlineCss }]
       : []
   }
+})
+
+watch(pageData, async () => {
+  await nextTick()
+  hydrateLazyImages()
 })
 
 function handleContentClick(event: MouseEvent) {

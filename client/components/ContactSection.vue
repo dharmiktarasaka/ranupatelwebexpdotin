@@ -121,7 +121,7 @@
               Quick questions? Message me directly on WhatsApp for faster responses.
             </p>
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/919016289684"
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#86d61d] hover:bg-[#74bf14] text-white text-xs sm:text-sm font-semibold transition-colors"
@@ -143,7 +143,7 @@
               Prefer to speak? Leave a voice message and I'll get back to you.
             </p>
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/919016289684"
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"

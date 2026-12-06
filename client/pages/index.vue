@@ -39,12 +39,12 @@
               >
                 Get Free Strategy Call
               </a>
-              <a
-                href="#outcomes"
+              <NuxtLink
+                to="/blog"
                 class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white hover:bg-slate-50 text-[#475569] text-sm font-semibold shadow-sm transition-colors"
               >
                 View Case Studies
-              </a>
+              </NuxtLink>
             </div>
 
             <p class="text-xs text-white/85 pt-1">
@@ -188,31 +188,22 @@
               </ul>
             </div>
 
+            <NuxtLink
+              v-if="service.to"
+              :to="service.to"
+              class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#86d61d] hover:bg-[#74bf14] text-white text-xs sm:text-sm font-semibold transition-colors"
+            >
+              <span>{{ service.cta }}</span>
+              <ArrowRight class="w-4 h-4" />
+            </NuxtLink>
             <a
+              v-else
               href="#contact"
               class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#86d61d] hover:bg-[#74bf14] text-white text-xs sm:text-sm font-semibold transition-colors"
             >
               <span>{{ service.cta }}</span>
               <ArrowRight class="w-4 h-4" />
             </a>
-          </div>
-        </div>
-
-        <!-- Expandable More Services -->
-        <div v-if="showMoreServices" class="grid grid-cols-1 md:grid-cols-2 gap-7 mt-7">
-          <div
-            v-for="extra in extraServices"
-            :key="extra.title"
-            class="bg-white rounded-2xl border border-slate-100 shadow-[0_4px_18px_rgba(15,23,42,0.04)] p-8"
-          >
-            <h3 class="text-lg font-bold text-[#1a2b42] mb-3">{{ extra.title }}</h3>
-            <p class="text-xs sm:text-[13px] text-[#5c6b7f] leading-relaxed mb-4">{{ extra.description }}</p>
-            <ul class="space-y-1.5">
-              <li v-for="o in extra.outcomes" :key="o" class="flex items-center gap-2 text-xs text-[#5c6b7f]">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#86d61d] shrink-0" />
-                <span>{{ o }}</span>
-              </li>
-            </ul>
           </div>
         </div>
 
@@ -224,12 +215,28 @@
         <div class="flex justify-center mt-8">
           <button
             type="button"
-            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-[#1a2b42] shadow-sm hover:border-[#86d61d] transition-colors"
+            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-medium text-[#1a2b42] shadow-sm hover:border-[#86d61d] transition-colors"
             @click="showMoreServices = !showMoreServices"
           >
-            <span>{{ showMoreServices ? 'Less Services' : 'More Services' }}</span>
+            <span>More Services</span>
             <ChevronDown class="w-4 h-4 transition-transform" :class="{ 'rotate-180': showMoreServices }" />
           </button>
+        </div>
+
+        <!-- Expandable More Services -->
+        <div
+          v-if="showMoreServices"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto mt-6"
+        >
+          <NuxtLink
+            v-for="extra in extraServices"
+            :key="extra.title"
+            :to="extra.to"
+            class="flex items-center justify-between px-5 py-3 rounded-lg bg-white border border-slate-200/80 shadow-[0_2px_8px_rgba(15,23,42,0.03)] text-xs sm:text-[13px] font-medium text-[#1a2b42] hover:border-[#86d61d] transition-colors"
+          >
+            <span class="flex-1 text-center">{{ extra.title }}</span>
+            <ExternalLink class="w-3.5 h-3.5 text-[#1a2b42] shrink-0 ml-2" />
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -451,7 +458,7 @@
 
             <div class="flex flex-wrap items-center gap-3.5 pt-4">
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/in/rashi-ranu-patel/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
@@ -493,6 +500,17 @@
           strategy, and user behaviour. These observations shape the recommendations and educational content shared on
           this website.
         </p>
+        <div class="mt-5 flex flex-wrap justify-center gap-4 text-xs font-semibold">
+          <NuxtLink to="/blog" class="text-[#86d61d] hover:underline">
+            Explore Blog &amp; Research Guides →
+          </NuxtLink>
+          <NuxtLink
+            to="/pretty-websites-killing-local-businesses-strategist-cure"
+            class="text-[#1a2b42] hover:text-[#86d61d] transition-colors"
+          >
+            Why Pretty Websites Fail Local Businesses →
+          </NuxtLink>
+        </div>
       </div>
     </section>
 
@@ -572,7 +590,10 @@
       </div>
     </section>
 
-    <!-- 18. CONTACT SECTION -->
+    <!-- 18. RESEARCH, GUIDES & PRACTICAL INSIGHTS -->
+    <BlogInsightsSection />
+
+    <!-- 19. CONTACT SECTION -->
     <ContactSection />
   </div>
 </template>
@@ -587,6 +608,7 @@ import {
   ChevronDown,
   Compass,
   Contact,
+  ExternalLink,
   Flame,
   Globe,
   Layers,

@@ -29,6 +29,7 @@ export interface CityLandingConfig {
   closingTitle: string
   closingParagraphs: string[]
   closingCta: string
+  blogLink?: { label: string; to: string }
 }
 
 export const chicagoConfig: CityLandingConfig = {
@@ -135,7 +136,11 @@ export const chicagoConfig: CityLandingConfig = {
   ],
   closingTitle: 'Ready to Turn Your Chicago Website into a Lead Machine?',
   closingParagraphs: ['Book your free web design audit and see how a strategist can grow your business in Chicago.'],
-  closingCta: 'Book My Free Audit'
+  closingCta: 'Book My Free Audit',
+  blogLink: {
+    label: 'Read: Freelance Web Design Chicago vs Agency',
+    to: '/freelance-web-design-chicago-vs-agency'
+  }
 }
 
 export const losAngelesConfig: CityLandingConfig = {
@@ -234,7 +239,11 @@ export const losAngelesConfig: CityLandingConfig = {
   closingParagraphs: [
     'Your website isn’t just digital real estate—it’s your growth engine. Los Angeles businesses don’t need another basic freelancer or overpriced agency. You need a strategist-led partner who designs, optimizes, and supports your long-term goals.'
   ],
-  closingCta: 'Get Free Website Audit'
+  closingCta: 'Get Free Website Audit',
+  blogLink: {
+    label: 'Read: Expert Website Design in Los Angeles',
+    to: '/expert-website-design-los-angeles'
+  }
 }
 
 export const wpNewYorkConfig: CityLandingConfig = {
@@ -321,7 +330,11 @@ export const wpNewYorkConfig: CityLandingConfig = {
     'Work with a WordPress developer who understands New York’s competitive market—and builds websites that rank, convert, and scale.',
     'Don’t settle for one-time fixes or overpriced agency retainers. I combine the flexibility of a freelancer with the strategy of a consultant. From emergency support to full-scale builds, your WordPress site will be secure, SEO-ready, and built for growth.'
   ],
-  closingCta: 'Book My Free WordPress Audit'
+  closingCta: 'Book My Free WordPress Audit',
+  blogLink: {
+    label: 'Read: How to Find the Best Freelance Web Developers in New York',
+    to: '/how-to-find-the-best-freelance-web-developers-in-new-york-for-your-project'
+  }
 }
 
 export const webDesignNycConfig: CityLandingConfig = {
@@ -430,5 +443,9 @@ export const webDesignNycConfig: CityLandingConfig = {
     'Get a website that ranks, converts, and builds trust in New York’s competitive market.',
     'Most websites in NYC fail because they’re either built without SEO or overloaded with agency overhead. I combine the creativity of a freelancer with the strategy of a consultant—so your site is affordable, optimized, and built to generate leads.'
   ],
-  closingCta: 'Book Your Free Website Audit Today'
+  closingCta: 'Book Your Free Website Audit Today',
+  blogLink: {
+    label: 'Read: New York Web Strategy & SEO Partner Guide',
+    to: '/new-york-web-strategy-seo-partner'
+  }
 }

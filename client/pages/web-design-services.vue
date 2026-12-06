@@ -49,7 +49,15 @@
 
         <p class="text-xs sm:text-sm text-[#475569] font-medium pt-5 max-w-xl mx-auto flex items-start gap-2">
           <Pin class="w-4 h-4 text-rose-500 shrink-0 mt-0.5" />
-          <span>A modern, responsive website solves these issues and helps you win trust online.</span>
+          <span>
+            A modern, responsive website solves these issues and helps you win trust online.
+            <NuxtLink
+              to="/pretty-websites-killing-local-businesses-strategist-cure"
+              class="text-[#86d61d] font-semibold hover:underline ml-1"
+            >
+              Read: Why “Pretty Websites” Fail Local Businesses →
+            </NuxtLink>
+          </span>
         </p>
       </div>
     </section>
@@ -237,6 +245,8 @@
         </div>
       </div>
     </section>
+
+    <BlogInsightsSection />
 
     <ContactSection :hide-header="true" />
   </div>
