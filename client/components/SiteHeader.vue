@@ -116,7 +116,7 @@
 
         <button
           type="button"
-          class="md:hidden p-2 rounded-md text-[#1a2b42] hover:bg-slate-100"
+          class="mobile-toggle-btn md:hidden p-2 rounded-md text-[#1a2b42] hover:bg-slate-100"
           aria-label="Toggle menu"
           @click="mobileOpen = !mobileOpen"
         >
@@ -149,8 +149,8 @@
       <div>
         <button
           type="button"
-          class="w-full flex items-center justify-between px-3 py-2 rounded-md text-sm font-medium hover:bg-[#f1f9e6]"
-          :class="isServicesActive ? 'text-[#86d61d] font-semibold' : 'text-[#1a2b42]'"
+          class="mobile-services-btn w-full flex items-center justify-between px-3 py-2 rounded-md text-sm font-medium hover:bg-[#f1f9e6]"
+          :class="isServicesActive ? 'is-active text-[#86d61d] font-semibold' : 'text-[#1a2b42]'"
           @click="mobileServicesOpen = !mobileServicesOpen"
         >
           <span>Services</span>
@@ -250,3 +250,47 @@ const isServicesActive = computed(
   () => route.path === '/services' || serviceLinks.some((item) => isItemActive(item))
 )
 </script>
+
+<style scoped>
+/* Prevent WordPress / Hello Elementor [type="button"] pink (#c36) rules from leaking into the site header */
+.mobile-toggle-btn,
+.mobile-toggle-btn:hover,
+.mobile-toggle-btn:focus,
+.mobile-toggle-btn:active,
+.mobile-services-btn,
+.mobile-services-btn:hover,
+.mobile-services-btn:focus,
+.mobile-services-btn:active {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+.mobile-toggle-btn,
+.mobile-toggle-btn:focus,
+.mobile-toggle-btn:active {
+  color: #1a2b42 !important;
+}
+
+.mobile-toggle-btn:hover {
+  background-color: #f1f5f9 !important;
+  color: #1a2b42 !important;
+}
+
+.mobile-services-btn {
+  display: flex !important;
+  width: 100% !important;
+  color: #1a2b42 !important;
+}
+
+.mobile-services-btn.is-active,
+.mobile-services-btn.is-active:hover,
+.mobile-services-btn.is-active:focus {
+  color: #86d61d !important;
+}
+
+.mobile-services-btn:hover {
+  background-color: #f1f9e6 !important;
+}
+</style>
