@@ -14,12 +14,12 @@
           Let’s make sure it’s you.
         </p>
         <div class="mt-8">
-          <a
-            href="#coaches-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center justify-center px-7 py-3 rounded-md bg-white hover:bg-slate-50 text-[#1a2b42] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book Free SEO Audit for Coaches
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -69,12 +69,12 @@
         </p>
 
         <div class="mt-6">
-          <a
-            href="#coaches-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center justify-center px-7 py-3 rounded-md bg-[#86d61d] hover:bg-[#74bf14] text-[#1a2b42] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book Free Strategy Call
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -266,13 +266,13 @@
         </ul>
 
         <div class="flex justify-center mt-8">
-          <a
-            href="#coaches-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>Book Your Free Local SEO Audit</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -298,13 +298,13 @@
           Rank Your Coaching Brand in Google AI Overviews?
         </p>
         <div class="mt-7">
-          <a
-            href="#contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>Schedule a Discovery Call</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>

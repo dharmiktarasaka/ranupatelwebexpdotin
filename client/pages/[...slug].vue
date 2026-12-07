@@ -14,9 +14,19 @@ const normalizedSlug = computed(() => {
   return raw.replace(/^\/+|\/+$/g, '')
 })
 
+// Never let static asset or internal JSON paths recurse through the catch-all page
+if (
+  /^(_wp|_blog|wp-content|images|_nuxt)\//.test(normalizedSlug.value) ||
+  /\.(json|css|js|map|png|jpe?g|webp|gif|svg|ico|woff2?|ttf|eot)$/i.test(normalizedSlug.value)
+) {
+  throw createError({ statusCode: 404, statusMessage: 'Page Not Found', fatal: false })
+}
+
 // Redirect legacy WordPress slugs that have dedicated Nuxt pages
 if (normalizedSlug.value === 'about-me') {
   await navigateTo('/about', { replace: true })
+} else if (normalizedSlug.value === 'contact') {
+  await navigateTo('/contact-me', { replace: true })
 } else if (normalizedSlug.value === 'aio-seo-services-usa-2026') {
   await navigateTo('/aio-seo-services', { replace: true })
 } else if (normalizedSlug.value === 'local-seo-for-coaches-usa-2026') {

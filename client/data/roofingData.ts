@@ -97,10 +97,13 @@ export const roofingTestimonials = [
 ]
 
 export const roofingPortfolioImages = [
-  { src: '/images/roofing/work-1.png', label: '4GC Roofing Website' },
-  { src: '/images/roofing/work-2.png', label: 'All-Star Fargo Construction' },
-  { src: '/images/roofing/work-3.png', label: 'Craftsmen Contractors' },
-  { src: '/images/roofing/work-4.png', label: 'Allstar Construction Roofing' }
+  { src: '/images/roofing/portfolio/Craftsmen-Contractors-RPWebexpert.png', label: 'Craftsmen Contractors' },
+  { src: '/images/roofing/portfolio/All-Star-Fargo.png', label: 'All-Star Fargo Construction' },
+  { src: '/images/roofing/portfolio/4GC-Ranu-Patel-Webexpert.png', label: '4GC Roofing Website' },
+  { src: '/images/roofing/portfolio/efggg.jpg', label: 'Decks & Outdoor Portfolio' },
+  { src: '/images/roofing/portfolio/eggg.jpg', label: 'Talkn Signs Website' },
+  { src: '/images/roofing/portfolio/hig.jpg', label: 'High-Yield Learning Website' },
+  { src: '/images/roofing/portfolio/Roofing-General-Allstar-Construction-RPWebexpert.png', label: 'Allstar Construction Roofing' }
 ]
 
 export const roofingFaqs = [

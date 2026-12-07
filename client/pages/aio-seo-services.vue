@@ -14,12 +14,12 @@
           built for <strong>AI Overviews, Generative Search (GSE)</strong>, and <strong>voice-based discovery</strong>.
         </p>
         <div class="mt-8">
-          <a
-            href="#aio-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center justify-center px-7 py-3 rounded-md bg-white hover:bg-slate-50 text-[#1a2b42] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Get Free AIO SEO Audit
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -47,12 +47,12 @@
         </div>
 
         <div class="mt-7 space-y-3">
-          <a
-            href="#aio-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center justify-center px-7 py-3 rounded-md bg-[#86d61d] hover:bg-[#74bf14] text-[#1a2b42] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book Free Strategy Call
-          </a>
+          </NuxtLink>
           <p class="text-xs text-[#5c6b7f]">
             Related reading:
             <NuxtLink to="/blend-geo-aio-aeo-google-rankings-2025" class="text-[#86d61d] font-semibold hover:underline">
@@ -214,28 +214,6 @@
     </section>
 
     <!-- 10. READY TO APPEAR IN GOOGLE'S AI OVERVIEWS? + CONTACT SECTION -->
-    <section id="aio-contact" class="pt-20 pb-10 bg-[#f8fafc] text-center">
-      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 class="text-2xl sm:text-3xl font-bold text-[#1a2b42] tracking-tight">
-          Ready to Appear in Google’s AI Overviews?
-        </h2>
-        <p class="mt-3 text-xs sm:text-sm text-[#5c6b7f]">
-          Start your free AIO SEO audit and see how prepared your website is for AI search.
-        </p>
-        <p class="mt-1.5 text-xs text-[#5c6b7f]">
-          ✓ 15 + years SEO experience &nbsp;✓ Ahmedabad team, USA focus &nbsp;✓ Transparent monthly reports
-        </p>
-        <div class="mt-7">
-          <a
-            href="#contact"
-            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
-          >
-            <span>Schedule on Calendly</span>
-            <ArrowRight class="w-4 h-4" />
-          </a>
-        </div>
-      </div>
-    </section>
 
     <BlogInsightsSection />
 

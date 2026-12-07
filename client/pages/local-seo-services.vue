@@ -30,12 +30,12 @@
         </ul>
 
         <div class="mt-8">
-          <a
-            href="#local-seo-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center justify-center px-7 py-3 rounded-md bg-white hover:bg-slate-50 text-[#1a2b42] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book a Free 30-Min Audit
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -186,13 +186,13 @@
         </div>
 
         <div class="flex justify-center mt-10">
-          <a
-            href="#local-seo-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-7 py-3 rounded-lg bg-[#86d61d] hover:bg-[#74bf14] text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             <span>Start With a Free Local Audit</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>

@@ -43,14 +43,14 @@
             </div>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-3">
-              <a
-                href="#about-contact"
+              <NuxtLink
+                to="/contact-me"
                 class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-[#86d61d] hover:bg-[#74bf14] text-white text-sm font-semibold shadow-sm transition-colors"
               >
                 Book Strategy Audit
-              </a>
+              </NuxtLink>
               <NuxtLink
-                to="/#services"
+                to="/seo-for-coaches-usa"
                 class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white hover:bg-slate-50 text-[#475569] text-sm font-semibold shadow-sm transition-colors"
               >
                 See Local SEO
@@ -216,7 +216,7 @@
 
         <div class="flex justify-center mt-10">
           <a
-            href="#about-contact"
+            href="/contact"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>How the Strategy Audit Works</span>
@@ -284,13 +284,13 @@
           Book a free 30-minute Strategy Audit and get a clear action plan for the next 30–90 days.
         </p>
         <div class="mt-7">
-          <a
-            href="#about-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>Book a Strategy Audit</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -333,12 +333,12 @@
           Let's map out your next quarter with a comprehensive Strategy Audit
         </p>
         <div class="mt-7">
-          <a
-            href="#about-contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center justify-center px-6 py-2.5 rounded-md bg-white hover:bg-slate-50 text-[#74bf14] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book Your Strategy Audit
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>

@@ -66,10 +66,16 @@ const { data: pageData, pending, error } = await useAsyncData<WpPageData | null>
   () => `wp-page-${cleanSlug.value}`,
   async () => {
     const slug = cleanSlug.value
-    if (!slug) return null
+    if (!slug || /^(_wp|_blog|wp-content|images)\//.test(slug) || slug.endsWith('.json')) {
+      return null
+    }
 
     try {
-      return await requestFetch<WpPageData>(`/_wp/${slug}.json`)
+      const res = await requestFetch<WpPageData>(`/_wp/${slug}.json`)
+      if (!res || typeof res !== 'object' || !('html' in res)) {
+        return null
+      }
+      return res
     } catch {
       return null
     }

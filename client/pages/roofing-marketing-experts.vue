@@ -1,7 +1,7 @@
 <template>
   <div>
     <!-- 1. HERO BANNER WITH ROOFER BG & CONNECT FORM -->
-    <section class="relative overflow-hidden bg-[#1e293b] text-white py-16 lg:py-20">
+    <section class="relative overflow-hidden bg-[#1e293b] text-white pt-16 pb-28 lg:pt-20 lg:pb-32">
       <img
         src="/images/roofing/hero-roofer.jpg"
         alt=""
@@ -47,12 +47,16 @@
 
           <!-- Right Connect With Me Card -->
           <div id="roofing-hero-form" class="lg:col-span-5">
-            <div class="rounded-xl overflow-hidden shadow-2xl border border-white/15 bg-[#1e293b]/95">
-              <div class="bg-[#86d61d] text-white text-center py-3 px-4 font-bold text-base">
+            <div class="relative rounded-xl overflow-hidden shadow-2xl border border-white/15 bg-[#22262b]">
+              <div
+                aria-hidden="true"
+                class="pointer-events-none absolute top-0 left-0 w-2/3 h-4/5 bg-[#86d61d]/90 -skew-x-12 -translate-x-12"
+              />
+              <div class="relative z-10 bg-[#86d61d] text-white text-center py-3 px-4 font-bold text-base">
                 Connect with me
               </div>
 
-              <form class="p-5 space-y-3 text-xs text-[#1a2b42]" @submit.prevent="heroSubmitted = true">
+              <form class="relative z-10 p-5 space-y-3 text-xs text-[#1a2b42]" @submit.prevent="heroSubmitted = true">
                 <input
                   v-model="heroForm.name"
                   type="text"
@@ -94,12 +98,15 @@
                   class="w-full rounded bg-white px-3 py-2 focus:outline-none"
                 />
 
-                <button
-                  type="submit"
-                  class="w-full rounded bg-[#86d61d] hover:bg-[#74bf14] text-white font-semibold py-2.5 text-sm transition-colors"
-                >
-                  Submit
-                </button>
+                <div class="pt-1 flex justify-center">
+                  <button
+                    type="submit"
+                    class="inline-flex items-center justify-center gap-1.5 px-7 py-2.5 rounded bg-[#86d61d] hover:bg-[#74bf14] text-white font-semibold text-xs sm:text-sm transition-colors shadow-sm"
+                  >
+                    <span>Submit</span>
+                    <ArrowRight class="w-3.5 h-3.5" />
+                  </button>
+                </div>
 
                 <p v-if="heroSubmitted" class="text-xs text-[#86d61d] font-medium text-center pt-1">
                   Thank you! Your inquiry has been received.
@@ -108,6 +115,45 @@
             </div>
           </div>
         </div>
+      </div>
+
+      <!-- Bottom Waves Brush Divider -->
+      <div class="pointer-events-none absolute inset-x-0 -bottom-px w-full overflow-hidden leading-none z-20">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          class="w-full h-16 sm:h-24 lg:h-28 block"
+        >
+          <path
+            d="M0,74 C140,28 280,108 430,78 C580,48 700,12 870,38 C1040,64 1180,96 1440,54 L1440,120 L0,120 Z"
+            fill="#ffffff"
+          />
+          <path
+            d="M0,88 C180,118 320,66 490,82 C660,98 760,36 960,56 C1130,72 1280,94 1440,70"
+            fill="none"
+            stroke="#1e293b"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            opacity="0.45"
+          />
+          <path
+            d="M110,58 C230,42 350,94 520,64"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity="0.85"
+          />
+          <path
+            d="M910,36 C1050,52 1210,76 1350,48"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            opacity="0.85"
+          />
+        </svg>
       </div>
     </section>
 
@@ -139,16 +185,15 @@
         </div>
 
         <div class="mt-7">
-          <a
-            href="#roofing-hero-form"
+          <NuxtLink
+            to="/about"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>Get a Free Marketing Consultation Today</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- 3. WHY CHOOSE ME? -->
     <section class="py-16 bg-[#f8fafc]">
@@ -197,18 +242,17 @@
             </ul>
 
             <div class="pt-3">
-              <a
-                href="#roofing-hero-form"
+              <NuxtLink
+                to="/contact-me"
                 class="inline-flex items-center gap-2 px-6 py-2.5 rounded border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
               >
                 <span>Let’s Talk About Growing Your Roofing Business!</span>
                 <ArrowRight class="w-4 h-4" />
-              </a>
+              </NuxtLink>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- 4. SERVICES OVERVIEW -->
     <section class="py-20 bg-white">
@@ -239,16 +283,15 @@
         </div>
 
         <div class="flex justify-center mt-10">
-          <a
-            href="#roofing-hero-form"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>Discover How I Can Help You</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- 5. CLIENT TESTIMONIALS -->
     <section class="py-20 bg-[#f8fafc]">
@@ -289,8 +332,7 @@
             @click="testiPage = dot - 1"
           />
         </div>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- 6. WHY HIRE ME AS YOUR ROOFING MARKETING EXPERT? -->
     <section class="py-20 bg-white">
@@ -327,13 +369,13 @@
               </li>
             </ul>
             <div class="pt-3">
-              <a
-                href="#roofing-hero-form"
+              <NuxtLink
+                to="/contact-me"
                 class="inline-flex items-center gap-2 px-6 py-2.5 rounded border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
               >
                 <span>Ready to Boost Your Roofing Business? Let’s Get Started!</span>
                 <ArrowRight class="w-4 h-4" />
-              </a>
+              </NuxtLink>
             </div>
           </div>
 
@@ -347,8 +389,7 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- 7. MY APPROACH -->
     <section class="py-16 bg-[#f8fafc]">
@@ -395,8 +436,7 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- 8. MY WORK PORTFOLIO -->
     <section class="py-20 bg-white">
@@ -405,26 +445,51 @@
           <h2 class="text-2xl sm:text-3xl font-bold text-[#1a2b42] tracking-tight">
             My Work <span class="text-[#86d61d]">Portfolio</span>
           </h2>
+          <div class="mt-3 flex items-center justify-center gap-3">
+            <span class="h-px w-10 bg-slate-300" />
+            <ImageIcon class="w-4 h-4 text-[#86d61d]" />
+            <span class="h-px w-10 bg-slate-300" />
+          </div>
         </div>
 
-        <div class="max-w-2xl mx-auto rounded-xl overflow-hidden border border-slate-200 shadow-md bg-slate-50">
-          <img
-            :src="roofingPortfolioImages[activeWork].src"
-            :alt="roofingPortfolioImages[activeWork].label"
-            class="w-full h-auto object-cover block"
-          />
+        <div class="relative max-w-4xl mx-auto flex items-center justify-center">
+          <button
+            type="button"
+            aria-label="Previous portfolio item"
+            class="absolute left-2 sm:static z-10 inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/90 sm:bg-transparent shadow sm:shadow-none text-[#1a2b42] sm:text-slate-400 hover:text-[#1a2b42] hover:bg-slate-100 transition-colors sm:mr-3 shrink-0"
+            @click="prevWork"
+          >
+            <ChevronLeft class="w-4 h-4 sm:w-5 sm:h-5" />
+          </button>
+
+          <div class="w-full max-w-2xl rounded-xl overflow-hidden border border-slate-200 shadow-md bg-slate-50">
+            <img
+              :src="roofingPortfolioImages[activeWork].src"
+              :alt="roofingPortfolioImages[activeWork].label"
+              class="w-full h-auto object-cover block"
+            />
+          </div>
+
+          <button
+            type="button"
+            aria-label="Next portfolio item"
+            class="absolute right-2 sm:static z-10 inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/90 sm:bg-transparent shadow sm:shadow-none text-[#1a2b42] sm:text-slate-400 hover:text-[#1a2b42] hover:bg-slate-100 transition-colors sm:ml-3 shrink-0"
+            @click="nextWork"
+          >
+            <ChevronRight class="w-4 h-4 sm:w-5 sm:h-5" />
+          </button>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 max-w-3xl mx-auto">
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 sm:gap-2.5 mt-4 sm:mt-6 max-w-4xl mx-auto">
           <button
             v-for="(img, idx) in roofingPortfolioImages"
             :key="img.src"
             type="button"
-            class="rounded-lg overflow-hidden border-2 transition-all"
-            :class="activeWork === idx ? 'border-[#86d61d] ring-2 ring-[#86d61d]/30' : 'border-slate-200 opacity-75 hover:opacity-100'"
+            class="rounded-lg overflow-hidden border-2 transition-all bg-white"
+            :class="activeWork === idx ? 'border-[#86d61d] ring-2 ring-[#86d61d]/30 opacity-100' : 'border-slate-200 opacity-75 hover:opacity-100'"
             @click="activeWork = idx"
           >
-            <img :src="img.src" :alt="img.label" class="w-full h-24 object-cover block" />
+            <img :src="img.src" :alt="img.label" class="w-full h-20 sm:h-16 lg:h-16 object-cover block" />
           </button>
         </div>
       </div>
@@ -443,14 +508,13 @@
         </div>
 
         <FaqAccordion :items="roofingFaqs" />
-      </div>
-    </section>
+      </div>    </section>
   </div>
 </template>
 
 <script setup lang="ts">
 import { computed, reactive, ref } from 'vue'
-import { ArrowRight, Check, Mail, Quote } from 'lucide-vue-next'
+import { ArrowRight, Check, ChevronLeft, ChevronRight, Image as ImageIcon, Mail, Quote } from 'lucide-vue-next'
 import {
   roofingBudgets,
   roofingFaqs,
@@ -483,4 +547,12 @@ const visibleTestimonials = computed(() => {
 })
 
 const activeWork = ref(0)
+
+function prevWork() {
+  activeWork.value = (activeWork.value - 1 + roofingPortfolioImages.length) % roofingPortfolioImages.length
+}
+
+function nextWork() {
+  activeWork.value = (activeWork.value + 1) % roofingPortfolioImages.length
+}
 </script>

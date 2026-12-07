@@ -225,8 +225,16 @@ const requestFetch = useRequestFetch()
 const { data: post, pending, error } = await useAsyncData<BlogPostFull | null>(
   () => `blog-post-${props.slug}`,
   async () => {
+    if (!props.slug || /^(_wp|_blog)\//.test(props.slug) || props.slug.endsWith('.json')) {
+      return null
+    }
+
     try {
-      return await requestFetch<BlogPostFull>(`/_blog/${props.slug}.json`)
+      const res = await requestFetch<BlogPostFull>(`/_blog/${props.slug}.json`)
+      if (!res || typeof res !== 'object' || !('contentHtml' in res)) {
+        return null
+      }
+      return res
     } catch {
       return null
     }

@@ -1,6 +1,15 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
-  devtools: { enabled: true },
+  devtools: { enabled: false },
+  sourcemap: { server: false, client: false },
+  nitro: {
+    sourceMap: false,
+    minify: false,
+    prerender: {
+      crawlLinks: false,
+      routes: []
+    }
+  },
   modules: ['@nuxtjs/tailwindcss'],
   css: ['~/assets/css/main.css'],
   vite: {

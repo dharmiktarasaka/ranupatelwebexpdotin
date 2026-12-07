@@ -33,12 +33,12 @@
             </p>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-2">
-              <a
-                href="#contact"
+              <NuxtLink
+                to="/contact-me"
                 class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-[#86d61d] hover:bg-[#74bf14] text-white text-sm font-semibold shadow-sm transition-colors"
               >
                 Get Free Strategy Call
-              </a>
+              </NuxtLink>
               <NuxtLink
                 to="/blog"
                 class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white hover:bg-slate-50 text-[#475569] text-sm font-semibold shadow-sm transition-colors"
@@ -196,14 +196,14 @@
               <span>{{ service.cta }}</span>
               <ArrowRight class="w-4 h-4" />
             </NuxtLink>
-            <a
+            <NuxtLink
               v-else
-              href="#contact"
+              to="/contact-me"
               class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#86d61d] hover:bg-[#74bf14] text-white text-xs sm:text-sm font-semibold transition-colors"
             >
               <span>{{ service.cta }}</span>
               <ArrowRight class="w-4 h-4" />
-            </a>
+            </NuxtLink>
           </div>
         </div>
 
@@ -276,13 +276,13 @@
         </p>
 
         <div class="flex justify-center mt-8">
-          <a
-            href="#contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>See How the Audit Works</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -363,13 +363,13 @@
         </div>
 
         <div class="flex justify-center mt-12">
-          <a
-            href="#contact"
+          <NuxtLink
+            to="/contact-me"
             class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg border border-[#86d61d] text-[#86d61d] hover:bg-[#f1f9e6] text-xs sm:text-sm font-semibold transition-colors"
           >
             <span>Book Strategy Audit</span>
             <ArrowRight class="w-4 h-4" />
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>
@@ -466,12 +466,12 @@
                 <span>Connect on LinkedIn</span>
                 <Linkedin class="w-4 h-4" />
               </a>
-              <a
-                href="#contact"
+              <NuxtLink
+                to="/contact-me"
                 class="inline-flex items-center justify-center px-6 py-2.5 rounded-lg bg-[#86d61d] hover:bg-[#74bf14] text-white text-xs sm:text-sm font-semibold transition-colors"
               >
                 Upwork Profile
-              </a>
+              </NuxtLink>
             </div>
           </div>
 

@@ -292,7 +292,9 @@
         </p>
         <div class="mt-7">
           <a
-            href="#strategy-audit-form"
+            href="https://calendly.com/free-consulting-meet/30min?month=2026-12"
+            target="_blank"
+            rel="noopener noreferrer"
             class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white hover:bg-slate-50 text-[#74bf14] text-xs sm:text-sm font-semibold shadow-sm transition-colors"
           >
             Book Your Free SEO &amp; Website Audit
