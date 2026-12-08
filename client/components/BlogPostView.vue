@@ -78,7 +78,7 @@
 
             <div class="p-6 sm:p-10">
               <!-- eslint-disable-next-line vue/no-v-html -->
-              <div class="wp-blog-prose" @click="handleContentClick" v-html="post.contentHtml" />
+              <div class="wp-blog-prose" @click="handleContentClick" v-html="sanitizedContentHtml" />
 
               <!-- Prev / Next Navigation -->
               <div
@@ -251,6 +251,8 @@ useHead(() => {
   }
 })
 
+const sanitizedContentHtml = computed(() => sanitizeWpHtml(post.value?.contentHtml))
+
 const currentIndex = computed(() => allPosts.findIndex((p) => p.slug === props.slug))
 const prevPost = computed(() => (currentIndex.value > 0 ? allPosts[currentIndex.value - 1] : null))
 const nextPost = computed(() =>
@@ -316,6 +318,8 @@ function onImgError(e: Event) {
   color: #334155;
   font-size: 1rem;
   line-height: 1.75;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 .wp-blog-prose :deep(h1),
 .wp-blog-prose :deep(h2) {
@@ -382,7 +386,10 @@ function onImgError(e: Event) {
   color: #475569;
 }
 .wp-blog-prose :deep(table) {
+  display: block;
   width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
   border-collapse: collapse;
   margin: 1.5rem 0;
   font-size: 0.875rem;

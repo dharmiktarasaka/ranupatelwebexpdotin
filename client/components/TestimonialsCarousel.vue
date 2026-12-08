@@ -5,7 +5,7 @@
       <button
         type="button"
         aria-label="Previous testimonials"
-        class="hidden sm:flex w-9 h-9 rounded-full items-center justify-center text-slate-300 hover:text-[#86d61d] hover:bg-slate-50 transition-colors shrink-0"
+        class="flex w-8 h-8 sm:w-9 sm:h-9 rounded-full items-center justify-center text-slate-400 sm:text-slate-300 hover:text-[#86d61d] hover:bg-slate-50 transition-colors shrink-0"
         @click="prev"
       >
         <ChevronLeft class="w-5 h-5" />
@@ -32,7 +32,7 @@
       <button
         type="button"
         aria-label="Next testimonials"
-        class="hidden sm:flex w-9 h-9 rounded-full items-center justify-center text-slate-300 hover:text-[#86d61d] hover:bg-slate-50 transition-colors shrink-0"
+        class="flex w-8 h-8 sm:w-9 sm:h-9 rounded-full items-center justify-center text-slate-400 sm:text-slate-300 hover:text-[#86d61d] hover:bg-slate-50 transition-colors shrink-0"
         @click="next"
       >
         <ChevronRight class="w-5 h-5" />

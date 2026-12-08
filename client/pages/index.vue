@@ -525,7 +525,7 @@
           <div
             v-for="skill in areasOfExpertise"
             :key="skill.label"
-            class="bg-white rounded-xl border border-slate-100 shadow-[0_2px_10px_rgba(15,23,42,0.03)] px-6 py-4 flex flex-col items-center justify-center gap-2 min-w-[180px] sm:min-w-[200px] hover:border-[#86d61d]/50 transition-colors"
+            class="bg-white rounded-xl border border-slate-100 shadow-[0_2px_10px_rgba(15,23,42,0.03)] px-6 py-4 flex flex-col items-center justify-center gap-2 w-full sm:w-auto sm:min-w-[200px] hover:border-[#86d61d]/50 transition-colors"
           >
             <component :is="iconMap[skill.icon]" class="w-5 h-5 text-[#86d61d]" />
             <span class="text-xs font-semibold text-[#475569]">{{ skill.label }}</span>
@@ -582,7 +582,7 @@
           <span
             v-for="item in whoIWorkBestWith"
             :key="item"
-            class="px-6 py-3 rounded-xl bg-white border border-slate-100 shadow-[0_2px_8px_rgba(15,23,42,0.03)] text-xs font-semibold text-[#475569] min-w-[140px] text-center"
+            class="px-5 sm:px-6 py-3 rounded-xl bg-white border border-slate-100 shadow-[0_2px_8px_rgba(15,23,42,0.03)] text-xs font-semibold text-[#475569] min-w-[120px] sm:min-w-[140px] text-center"
           >
             {{ item }}
           </span>

@@ -18,7 +18,7 @@
     </div>
 
     <!-- eslint-disable-next-line vue/no-v-html -->
-    <div v-else ref="contentRef" class="wp-cloned-content" @click="handleContentClick" v-html="pageData.html" />
+    <div v-else ref="contentRef" class="wp-cloned-content" @click="handleContentClick" v-html="sanitizedHtml" />
   </div>
 </template>
 
@@ -99,6 +99,8 @@ useHead(() => {
   }
 })
 
+const sanitizedHtml = computed(() => sanitizeWpHtml(pageData.value?.html))
+
 watch(pageData, async () => {
   await nextTick()
   hydrateLazyImages()
@@ -129,6 +131,27 @@ function handleContentClick(event: MouseEvent) {
   }
 }
 </script>
+
+<style scoped>
+.wp-cloned-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.wp-cloned-content :deep(img),
+.wp-cloned-content :deep(video),
+.wp-cloned-content :deep(iframe) {
+  max-width: 100% !important;
+  height: auto;
+}
+
+.wp-cloned-content :deep(table) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+</style>
 
 <style scoped>
 .wp-cloned-wrapper {
